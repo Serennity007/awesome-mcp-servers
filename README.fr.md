@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#serveurs)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#serveurs)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Développement | Créer et exécuter des tests QA, puis trier les résultats | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | Extraction web hébergée, exploration, découverte d'URL et recherche | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Communication | Capture de leads hébergée, analyses popup/formulaire et workflows de campagnes e-mail | Remote: https://mcp.popt.in/mcp |
+| 15 | [Kite](servers/kite.md) | 🎨 Design | Hosted design canvas: agents draw editable frames, text and components in a shared file | Remote: https://kite.new/api/mcp |
 
 ---
 
@@ -106,6 +107,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 📁 Fichiers | Filesystem | Opérations sur fichiers locaux |
 | [🌐 Web](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | Recherche, automatisation de navigateur, publication de sites, extraction web |
 | 🧠 Connaissance | Memory, Context7 | Contexte persistant, documentation en direct |
+| [🎨 Design](by-category/design.md) | Kite | Design canvases and UI layout |
 
 ---
 

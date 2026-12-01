@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#サーバー一覧)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#サーバー一覧)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 開発 | QAテストを作成・実行し、結果をトリアージ | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | ホスト型のウェブ抽出、クローリング、URL探索、検索 | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 コミュニケーション | ホスト型のリード獲得、ポップアップ/フォーム分析、メールキャンペーンのワークフロー | Remote: https://mcp.popt.in/mcp |
+| 15 | [Kite](servers/kite.md) | 🎨 Design | Hosted design canvas: agents draw editable frames, text and components in a shared file | Remote: https://kite.new/api/mcp |
 
 ---
 
@@ -106,6 +107,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 📁 ファイル | Filesystem | ローカルファイル操作 |
 | [🌐 Web](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | 検索、ブラウザ自動化、サイト公開、ウェブ抽出 |
 | 🧠 ナレッジ | Memory, Context7 | 永続コンテキスト、ライブドキュメント |
+| [🎨 Design](by-category/design.md) | Kite | Design canvases and UI layout |
 
 ---
 
