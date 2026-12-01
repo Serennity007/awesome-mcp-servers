@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#서버)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#서버)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → 최신 문서 가져오기 → "최신 API입니다..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 개발 | QA 테스트를 작성하고 실행한 뒤 결과 분류 | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 웹 | 호스팅형 웹 추출, 크롤링, URL 발견 및 검색 | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 커뮤니케이션 | 호스팅형 리드 수집, 팝업/폼 분석 및 이메일 캠페인 워크플로 | Remote: https://mcp.popt.in/mcp |
+| 15 | [Kite](servers/kite.md) | 🎨 Design | Hosted design canvas: agents draw editable frames, text and components in a shared file | Remote: https://kite.new/api/mcp |
 
 ---
 
@@ -106,6 +107,7 @@ AI:  → 최신 문서 가져오기 → "최신 API입니다..."
 | 📁 파일 | Filesystem | 로컬 파일 연산 |
 | [🌐 웹](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | 검색, 브라우저 자동화, 사이트 게시, 웹 추출 |
 | 🧠 지식 | Memory, Context7 | 영구 컨텍스트, 최신 문서 |
+| [🎨 Design](by-category/design.md) | Kite | Design canvases and UI layout |
 
 ---
 
