@@ -8,6 +8,7 @@ MCP servers for team communication and collaboration.
 |--------|-------------|---------|--------|
 | [Slack](../servers/slack.md) | Send messages and manage channels | `@modelcontextprotocol/server-slack` | Archived (unmaintained) |
 | [Poptin](../servers/poptin.md) | Hosted lead-capture analytics and email campaign workflows | Remote: https://mcp.popt.in/mcp | Stable |
+| [Eventtia](../servers/eventtia.md) | Hosted event management: events, attendees, registrations, check-ins | Remote: https://connect-mcp.eventtia.com/mcp | Stable |
 
 ## Typical Workflows
 
