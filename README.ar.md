@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#الخوادم)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#الخوادم)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI: → يجلب الوثائق الحية → "إليك آخر API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 تطوير | إنشاء اختبارات ضمان الجودة وتشغيلها، ثم فرز النتائج | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 ويب | استخراج محتوى الويب المستضاف والزحف واكتشاف الروابط والبحث | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 اتصالات | استقطاب العملاء المستضاف وتحليلات النوافذ المنبثقة/النماذج وسير عمل حملات البريد الإلكتروني | Remote: https://mcp.popt.in/mcp |
+| 15 | [Eventtia](servers/eventtia.md) | 💬 اتصالات | إدارة الفعاليات المستضافة: الفعاليات والحضور والتسجيلات وجداول الأعمال وتسجيل الحضور والمدفوعات | Remote: https://connect-mcp.eventtia.com/mcp |
 
 ---
 
@@ -102,7 +103,7 @@ AI: → يجلب الوثائق الحية → "إليك آخر API..."
 |----------|---------|-------------|
 | [🔧 تطوير](by-category/development.md) | GitHub, ContextStream, Agent QA | الكود، المستودعات، سياق المشروع المشترك، اختبارات ضمان الجودة |
 | [🗄️ قواعد بيانات](by-category/databases.md) | PostgreSQL, Redis | الاستعلام، التخزين، التخزين المؤقت |
-| [💬 اتصالات](by-category/communication.md) | Slack, Poptin | المراسلة |
+| [💬 اتصالات](by-category/communication.md) | Slack, Poptin, Eventtia | المراسلة |
 | 📁 ملفات | Filesystem | عمليات الملفات المحلية |
 | [🌐 ويب](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | البحث، أتمتة المتصفح، نشر المواقع، استخراج محتوى الويب |
 | 🧠 معرفة | Memory, Context7 | السياق الدائم، الوثائق الحية |
