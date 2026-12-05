@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#servers)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#servers)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Development | Author and run QA tests, then triage results | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | Hosted web extraction, crawling, URL discovery and search | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Communication | Hosted lead-capture, popup/form analytics and email campaign workflows | Remote: https://mcp.popt.in/mcp |
+| 15 | [ThreeNative Asset MCP](servers/threenative-asset-mcp.md) | 📁 Files | Search, inspect and download game-ready 3D models, textures, HDRIs, animations and audio | `threenative-asset-mcp` |
 
 ---
 
@@ -103,7 +104,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | [🔧 Development](by-category/development.md) | GitHub, ContextStream, Agent QA | Code, repos, shared project context, QA testing |
 | [🗄️ Databases](by-category/databases.md) | PostgreSQL, Redis | Query, store, cache |
 | [💬 Communication](by-category/communication.md) | Slack, Poptin | Messaging |
-| 📁 Files | Filesystem | Local file operations |
+| 📁 Files | Filesystem, ThreeNative Asset MCP | Local file operations, game asset search and download |
 | [🌐 Web](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | Search, browser automation, web extraction, site publishing |
 | 🧠 Knowledge | Memory, Context7 | Persistent context, live docs |
 
