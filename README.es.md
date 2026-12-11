@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#servidores)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#servidores)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Desarrollo | Crear y ejecutar pruebas de QA, luego clasificar los resultados | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | Extracción web alojada, rastreo, descubrimiento de URL y búsqueda | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Comunicación | Captura de leads alojada, análisis de pop-ups/formularios y flujos de campañas de correo | Remote: https://mcp.popt.in/mcp |
+| 15 | [Vidmoat](servers/vidmoat.md) | 🎬 Media | Hosted AI video editor: edit a real timeline by chat and render MP4s | Remote: https://api.vidmoat.com/api/mcp |
 
 ---
 
@@ -106,6 +107,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 📁 Archivos | Filesystem | Operaciones con archivos locales |
 | [🌐 Web](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | Búsqueda, automatización de navegador, publicación de sitios, extracción web |
 | 🧠 Conocimiento | Memory, Context7 | Contexto persistente, documentación en vivo |
+| [🎬 Media](by-category/media.md) | Vidmoat | Video editing and media production |
 
 ---
 

@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#серверы)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#серверы)
 
 <br/>
 
@@ -93,6 +93,7 @@
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Разработка | Создание и запуск QA-тестов, затем триаж результатов | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Веб | Размещённое извлечение веб-контента, обход сайтов, поиск URL и веб-поиск | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Коммуникация | Хостинговый захват лидов, аналитика попапов/форм и рабочие процессы email-кампаний | Remote: https://mcp.popt.in/mcp |
+| 15 | [Vidmoat](servers/vidmoat.md) | 🎬 Media | Hosted AI video editor: edit a real timeline by chat and render MP4s | Remote: https://api.vidmoat.com/api/mcp |
 
 ---
 
@@ -106,6 +107,7 @@
 | 📁 Файлы | Filesystem | Работа с локальными файлами |
 | [🌐 Веб](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | Поиск, автоматизация браузера, публикация сайтов, извлечение веб-контента |
 | 🧠 Знания | Memory, Context7 | Постоянный контекст, актуальные доки |
+| [🎬 Media](by-category/media.md) | Vidmoat | Video editing and media production |
 
 ---
 
