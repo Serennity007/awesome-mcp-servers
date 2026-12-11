@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#الخوادم)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#الخوادم)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI: → يجلب الوثائق الحية → "إليك آخر API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 تطوير | إنشاء اختبارات ضمان الجودة وتشغيلها، ثم فرز النتائج | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 ويب | استخراج محتوى الويب المستضاف والزحف واكتشاف الروابط والبحث | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 اتصالات | استقطاب العملاء المستضاف وتحليلات النوافذ المنبثقة/النماذج وسير عمل حملات البريد الإلكتروني | Remote: https://mcp.popt.in/mcp |
+| 15 | [Vidmoat](servers/vidmoat.md) | 🎬 Media | Hosted AI video editor: edit a real timeline by chat and render MP4s | Remote: https://api.vidmoat.com/api/mcp |
 
 ---
 
@@ -106,6 +107,7 @@ AI: → يجلب الوثائق الحية → "إليك آخر API..."
 | 📁 ملفات | Filesystem | عمليات الملفات المحلية |
 | [🌐 ويب](by-category/web.md) | Web Search, Puppeteer, Kleap, Geonode | البحث، أتمتة المتصفح، نشر المواقع، استخراج محتوى الويب |
 | 🧠 معرفة | Memory, Context7 | السياق الدائم، الوثائق الحية |
+| [🎬 Media](by-category/media.md) | Vidmoat | Video editing and media production |
 
 ---
 
