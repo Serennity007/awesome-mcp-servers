@@ -8,6 +8,7 @@ MCP servers for team communication and collaboration.
 |--------|-------------|---------|--------|
 | [Slack](../servers/slack.md) | Send messages and manage channels | `@modelcontextprotocol/server-slack` | Archived (unmaintained) |
 | [Poptin](../servers/poptin.md) | Hosted lead-capture analytics and email campaign workflows | Remote: https://mcp.popt.in/mcp | Stable |
+| [LinkedCamp](../servers/linkedcamp.md) | Hosted LinkedIn and email outreach campaigns, sequences, leads and unified inbox | Remote: https://mcp.linkedcamp.com/mcp | Stable |
 
 ## Typical Workflows
 

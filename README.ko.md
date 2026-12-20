@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#서버)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#서버)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → 최신 문서 가져오기 → "최신 API입니다..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 개발 | QA 테스트를 작성하고 실행한 뒤 결과 분류 | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 웹 | 호스팅형 웹 추출, 크롤링, URL 발견 및 검색 | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 커뮤니케이션 | 호스팅형 리드 수집, 팝업/폼 분석 및 이메일 캠페인 워크플로 | Remote: https://mcp.popt.in/mcp |
+| 15 | [LinkedCamp](servers/linkedcamp.md) | 💬 Communication | Hosted LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics | Remote: https://mcp.linkedcamp.com/mcp |
 
 ---
 

@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#server)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#server)
 
 <br/>
 
@@ -93,6 +93,7 @@ KI:  → Holt aktuelle Docs → "Hier ist die neueste API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Entwicklung | QA-Tests erstellen und ausführen, dann Ergebnisse triagieren | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | Gehostete Web-Extraktion, Crawling, URL-Erkennung und Suche | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Kommunikation | Gehostete Lead-Erfassung, Popup-/Formular-Analysen und E-Mail-Kampagnen-Workflows | Remote: https://mcp.popt.in/mcp |
+| 15 | [LinkedCamp](servers/linkedcamp.md) | 💬 Communication | Hosted LinkedIn and email outreach: campaigns, sequences, leads, unified inbox and analytics | Remote: https://mcp.linkedcamp.com/mcp |
 
 ---
 
