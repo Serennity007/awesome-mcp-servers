@@ -9,6 +9,7 @@ MCP servers for software development workflows — code, repos, and DevOps.
 | [GitHub](../servers/github.md) | Repos, issues, PRs, and code search | `@modelcontextprotocol/server-github` | Archived (unmaintained) |
 | [ContextStream](../servers/contextstream.md) | Shared project context — code search plus decisions, lessons, and plans | `@contextstream/mcp-server` | Stable |
 | [Agent QA](../servers/agent-qa.md) | Author and run QA tests, then triage results | `agent-qa` | Beta |
+| [PlugMCP directory](../servers/plugmcp-directory.md) | Search MCP servers and agent skills, compare them, and get install configs for your client | `plugmcp-mcp` | Stable |
 
 ## Typical Workflows
 

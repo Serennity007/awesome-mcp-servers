@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#servers)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#servers)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Development | Author and run QA tests, then triage results | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | Hosted web extraction, crawling, URL discovery and search | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Communication | Hosted lead-capture, popup/form analytics and email campaign workflows | Remote: https://mcp.popt.in/mcp |
+| 15 | [PlugMCP directory](servers/plugmcp-directory.md) | 🔧 Development | Search MCP servers and agent skills, compare them, and get install configs for your client | `plugmcp-mcp` |
 
 ---
 
@@ -100,7 +101,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 
 | Category | Servers | Description |
 |----------|---------|-------------|
-| [🔧 Development](by-category/development.md) | GitHub, ContextStream, Agent QA | Code, repos, shared project context, QA testing |
+| [🔧 Development](by-category/development.md) | GitHub, ContextStream, Agent QA, PlugMCP directory | Code, repos, shared project context, QA testing |
 | [🗄️ Databases](by-category/databases.md) | PostgreSQL, Redis | Query, store, cache |
 | [💬 Communication](by-category/communication.md) | Slack, Poptin | Messaging |
 | 📁 Files | Filesystem | Local file operations |
