@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#servidores)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#servidores)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 Desarrollo | Crear y ejecutar pruebas de QA, luego clasificar los resultados | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | Extracción web alojada, rastreo, descubrimiento de URL y búsqueda | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 Comunicación | Captura de leads alojada, análisis de pop-ups/formularios y flujos de campañas de correo | Remote: https://mcp.popt.in/mcp |
+| 15 | [AgentFirmware](servers/agentfirmware.md) | 🔧 Development | One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run | Remote: https://agentfirmware.com/mcp |
 
 ---
 
@@ -100,7 +101,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 
 | Categoría | Servidores | Descripción |
 |----------|---------|-------------|
-| [🔧 Desarrollo](by-category/development.md) | GitHub, ContextStream, Agent QA | Código, repos, contexto compartido de proyecto, pruebas QA |
+| [🔧 Desarrollo](by-category/development.md) | GitHub, ContextStream, Agent QA, AgentFirmware | Código, repos, contexto compartido de proyecto, pruebas QA |
 | [🗄️ Bases de datos](by-category/databases.md) | PostgreSQL, Redis | Consultas, almacenamiento, caché |
 | [💬 Comunicación](by-category/communication.md) | Slack, Poptin | Mensajería |
 | 📁 Archivos | Filesystem | Operaciones con archivos locales |

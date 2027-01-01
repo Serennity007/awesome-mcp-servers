@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#サーバー一覧)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#サーバー一覧)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 開発 | QAテストを作成・実行し、結果をトリアージ | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 Web | ホスト型のウェブ抽出、クローリング、URL探索、検索 | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 コミュニケーション | ホスト型のリード獲得、ポップアップ/フォーム分析、メールキャンペーンのワークフロー | Remote: https://mcp.popt.in/mcp |
+| 15 | [AgentFirmware](servers/agentfirmware.md) | 🔧 Development | One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run | Remote: https://agentfirmware.com/mcp |
 
 ---
 
@@ -100,7 +101,7 @@ AI:  → Fetches live docs → "Here's the latest API..."
 
 | カテゴリ | サーバー | 説明 |
 |----------|---------|-------------|
-| [🔧 開発](by-category/development.md) | GitHub, ContextStream, Agent QA | コード、リポジトリ、共有プロジェクトコンテキスト、QAテスト |
+| [🔧 開発](by-category/development.md) | GitHub, ContextStream, Agent QA, AgentFirmware | コード、リポジトリ、共有プロジェクトコンテキスト、QAテスト |
 | [🗄️ データベース](by-category/databases.md) | PostgreSQL, Redis | クエリ、ストレージ、キャッシュ |
 | [💬 コミュニケーション](by-category/communication.md) | Slack, Poptin | メッセージング |
 | 📁 ファイル | Filesystem | ローカルファイル操作 |

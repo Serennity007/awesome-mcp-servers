@@ -16,7 +16,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Servers](https://img.shields.io/badge/Servers-14-blue)](#서버)
+[![Servers](https://img.shields.io/badge/Servers-15-blue)](#서버)
 
 <br/>
 
@@ -93,6 +93,7 @@ AI:  → 최신 문서 가져오기 → "최신 API입니다..."
 | 12 | [Agent QA](servers/agent-qa.md) | 🔧 개발 | QA 테스트를 작성하고 실행한 뒤 결과 분류 | `agent-qa` |
 | 13 | [Geonode](servers/geonode.md) | 🌐 웹 | 호스팅형 웹 추출, 크롤링, URL 발견 및 검색 | Remote: https://mcp.geonode.com/mcp |
 | 14 | [Poptin](servers/poptin.md) | 💬 커뮤니케이션 | 호스팅형 리드 수집, 팝업/폼 분석 및 이메일 캠페인 워크플로 | Remote: https://mcp.popt.in/mcp |
+| 15 | [AgentFirmware](servers/agentfirmware.md) | 🔧 Development | One-use tools for AI agents: exact math, dates, lists and text, with a receipt for every run | Remote: https://agentfirmware.com/mcp |
 
 ---
 
@@ -100,7 +101,7 @@ AI:  → 최신 문서 가져오기 → "최신 API입니다..."
 
 | 카테고리 | 서버 | 설명 |
 |----------|---------|-------------|
-| [🔧 개발](by-category/development.md) | GitHub, ContextStream, Agent QA | 코드, 레포, 공유 프로젝트 컨텍스트, QA 테스트 |
+| [🔧 개발](by-category/development.md) | GitHub, ContextStream, Agent QA, AgentFirmware | 코드, 레포, 공유 프로젝트 컨텍스트, QA 테스트 |
 | [🗄️ 데이터베이스](by-category/databases.md) | PostgreSQL, Redis | 쿼리, 저장, 캐시 |
 | [💬 커뮤니케이션](by-category/communication.md) | Slack, Poptin | 메시징 |
 | 📁 파일 | Filesystem | 로컬 파일 연산 |
